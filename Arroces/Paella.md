@@ -32,7 +32,7 @@ Quitando el agua y el arroz el resto de cantidades son un poco a ojo. No importa
 4. Doramos el pollo y el conejo en la paella.
 5. Cuando esté dorado echamos la asadurilla y dejamos que se fria.
 6. Echamos el tomate y dejamos que se sofría.
-7. Una vez hecho el sofrito echamos las vainas y el garrafón. Y dejamos que se fría un poco.
+7. Una vez hecho el sofrito echamos las alcachofas limpias y en cuartos, las vainas y el garrafón. Y dejamos que se fría un poco.
 8. Mientras en un almirez machacamos los ajos, el azafrán y la pastilla de caldo de pollo y le añadimos agua caliente hasta llenar el almirez. Revolvemos y echamos en la paella. Lo dejamos hasta que reduzca.
 9. Echamos el agua (podemos usar el agua de cocer el garrafón), el laurel, el tomillo, el pimentón y colorante (la alcachofa le da un color verde, usarlo, si la quieres amarilla pon el colorante).
 10. Echamos sal y probamos el caldo, hasta estar un poquitín apuntado de sal.
