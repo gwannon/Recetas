@@ -3,7 +3,7 @@
 * Croquetones de risotto con mozarrella
 * Arroz tailandés con piña
 * [Jambalaya](https://github.com/gwannon/Recetas/blob/main/Arroces/Jambalaya.md)
-* [Paella](https://github.com/gwannon/Recetas/blob/main/README.md](https://github.com/gwannon/Recetas/blob/main/Arroces/Paella.md)
+* [Paella](https://github.com/gwannon/Recetas/blob/main/Arroces/Paella.md)
 * Risotto de pollo
 # Entrantes y picoteo
 * Gyozas
