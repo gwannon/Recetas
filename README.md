@@ -5,6 +5,7 @@
 * [Jambalaya](https://github.com/gwannon/Recetas/blob/main/Arroces/Jambalaya.md)
 * [Paella](https://github.com/gwannon/Recetas/blob/main/Arroces/Paella.md)
 * Risotto de pollo
+* [Tajín de pollo](https://github.com/gwannon/Recetas/blob/main/Arroces/TajinPollo.md)
 # Entrantes y picoteo
 * Gyozas
 * [Karaage (pollo frito japonés)](https://github.com/gwannon/Recetas/blob/main/EntrantesPicoteo/Karaage.md)
