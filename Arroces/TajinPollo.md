@@ -12,6 +12,7 @@
 * 3 cucharadas de miel
 * 1 cucharadita de canela molida
 * 1 cucharadita de comino
+* 1 cucharadita de colorante alimentario
 * 1 sobrecito de azafrán
 * Aceite de oliva
 
